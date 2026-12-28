@@ -4,7 +4,14 @@ __pycache__/
 node_modules/
 dist/
 .env
-data/raw/*
+# Datasets : ne jamais versionner
+/data/tp_dataset/
+/data/tp_640/
+
+# Fichiers générés
 outputs/*
+
+# Conserver les dossiers vides nécessaires
 !data/raw/.gitkeep
 !outputs/.gitkeep
+
